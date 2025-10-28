@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="UTS.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h2>Input Data</h2>
+        <label for="NL">NAMA LENGKAP</label>
+        <input class="Nama" type="text" id="NL" name="NL" placeholder="ALBEK">
+        <label for="NIM">NIM</label>
+        <input class="Nim" type="text" name="NIM" id="NIM" placeholder="2411102441261">
+        <Label for="SMS">SEMESTER</Label>
+        <input class="Semes" type="text" name="SMS" id="SMS" placeholder="SEMESTER">
+        <label for="PS">PROGRAM STUDI</label>
+        <input list="browsers" id="PS" placeholder="-PILIH-">
+        <datalist id="browsers">
+            <option value="Teknik Informatika">
+            <option value="Psikologi">
+            <option value="Teknik Mesin">
+            <option value="Akuntansi">
+            <option value="Hubungan Internasional">
+        </datalist>
+        <label for="email">EMAIL</label>
+        <input class="Gmail" type="email" name="email" id="email" placeholder="ALBEK@gmail.com">
+        <button id="submit-btn">Kirim Data</button>
+    </div>
+
+    <script src="UTS.js"></script>
+</body>
+
+</html>
